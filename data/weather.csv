@@ -1,0 +1,6 @@
+Date,Location,MinTemp,MaxTemp,Rainfall,WindSpeed,Humidity,Pressure,Cloud,Temp9am,Temp3pm
+2023-01-01,Bangalore,19,28,0.0,14,72,1012,6,22,27
+2023-01-02,Bangalore,18,29,1.2,15,70,1013,5,23,28
+2023-01-03,Bangalore,20,30,0.0,16,68,1011,4,24,29
+2023-01-04,Bangalore,21,31,0.0,17,67,1010,4,25,30
+2023-01-05,Bangalore,19,28,2.4,14,74,1014,6,22,27
